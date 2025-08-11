@@ -1,0 +1,224 @@
+:root{
+    --shadow:  10px 12px 17px 20px rgba(0, 0, 0, 0.09);
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    background-color: #e7eaeeff;
+}
+.main-container{
+    margin: 30px 10%;
+    display: grid;
+    grid-template-columns: 500px 250px 250px;
+    grid-template-rows: 330px auto;
+    gap: 20px;
+    height: 500px;
+    padding: 30px 50px;
+}
+/* Daniel */
+.daniel-container{
+    width: 500px;
+    background-color: #7541c8ff;
+    position: relative;
+    border-radius: 10px;
+    height: 330px;
+    /* box-shadow: 10px 12px 17px 20px rgba(0, 0, 0, 0.09); */
+    box-shadow: var(--shadow);
+}
+.daniel-container .statu{
+    margin: 30px 0 0 15px;
+    font-size: 12px;
+    color: #e7eaeeff;
+    font-weight: 400;
+    position: absolute;
+    left: 16%;
+    top:6%;
+}
+.qu-img{
+    object-fit: cover;
+    position: absolute;
+    right: 0;
+    padding-right: 70px;
+    width: 180px;
+    border-radius: 0;    
+}
+/*  */
+.title-name{
+    margin: 30px 0 0 15px;
+    font-size: 14px;
+    color: #e7eaeeff;
+    font-weight: 500;
+
+}
+
+.profile-img{
+    width: 50px;
+    border-radius: 50%;
+    margin: 20px 0 5px 30px ;
+   
+}
+h6{
+    display: inline;
+}
+.main-paragraph{
+    padding: 0 30px;
+    color:white;
+    font-weight:500;
+    font-size: 18px;
+    z-index: 1;
+    position: relative;
+   
+}
+.desc-paragraph{
+    font-size: 14px;
+    color:#e7eaeeff;   
+    padding: 0 30px;
+}
+.title-name{
+    position: absolute;
+    font-weight: 500;
+
+}
+/* Jonathan */
+.jonathan-container{
+    width: 250px;
+    background-color:#48556aff;
+    position: relative;
+    border-radius: 10px;
+    height: 330px;
+    box-shadow: var(--shadow);
+}
+.jonathan-container .statu{
+    margin: 30px 0 0 15px;
+    font-size: 12px;
+    color: #e7eaeeff;
+    font-weight: 400;
+    position: absolute;
+    left: 32%;
+    top:6%;
+}
+/* Jeanette */
+.jeanette-container{
+    width: 250px;
+    background-color:#ffffffff;
+    position: relative;
+    border-radius: 10px;
+    height: 300px;
+    box-shadow: var(--shadow);
+    
+}
+.jeanette-container .statu{
+    margin: 30px 0 0 15px;
+    font-size: 12px;
+    color: #19212eff;
+    font-weight: 400;
+    position: absolute;
+    left: 32%;
+    top:6%;
+}
+/* Patrick */
+.patrick-container{
+    width: 500px;
+    background-color: #19212eff;
+    position: relative;
+    border-radius: 10px;
+    height: 300px;
+    right: 250px;
+    box-shadow: var(--shadow);
+}
+.patrick-container .desc-paragraph{
+    padding-right: 33px;
+    padding-left: 28px;
+    font-size: 12px;
+}
+.patrick-container .title-name{
+    color: #e7eaeeff;
+    font-weight: 500;
+}
+.patrick-container .statu{
+    margin: 30px 0 0 15px;
+    font-size: 12px;
+    color: #e7eaeeff;
+    font-weight: 400;
+    position: absolute;
+    left: 16%;
+    top:6%;
+}
+/* Kira */
+.kira-container{
+    width: 250px;
+    background-color:#ffffffff;
+    position: relative;
+    border-radius: 10px;
+    grid-row: span 2;
+    box-shadow: var(--shadow);
+}
+
+.kira-container .statu{
+    margin: 30px 0 0 15px;
+    font-size: 12px;
+    color: #19212eff;
+    font-weight: 400;
+    position: absolute;
+    left: 32%;
+    top: 3%;
+}
+/*  */
+.jeanette-container .main-paragraph , .kira-container .main-paragraph{
+    color: #48556aff;
+    font-weight:600 ;
+    font-size: 20px;
+}
+.jeanette-container .desc-paragraph, .kira-container .desc-paragraph {
+    color: #676d7eff;
+    font-weight: 500;
+    padding: 0 10px 0 30px;
+}
+
+.kira-container .title-name ,.jeanette-container .title-name{
+    color: #48556aff;
+    font-weight: 500;
+}
+.jeanette-container>img,
+.kira-container>img {
+    width: 56px;
+}
+.daniel-container>img:first-child, .patrick-container>img{
+    border: 3px solid #c4a2f6ff;
+}
+.attribution{
+    text-align: center;
+    position: relative;
+    left: 60%;
+}
+/* Mobile */
+@media (max-width: 485px)  {
+    .main-container {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 20px;
+        margin: 20px;
+        padding: 0;
+        height: auto;
+    }
+
+    .main-container > div {
+        width: 100% !important;
+        height: auto;
+        right: 0 !important;
+    }
+    .kira-container{
+        order: 1;
+    }
+    .attribution{
+        order: 2;
+    }
+    .attribution{
+        text-align: center;
+        left: 0;
+    }
+}
